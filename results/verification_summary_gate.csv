@@ -1,0 +1,4 @@
+M,N,W,total_vectors,result,sim_seconds
+3,8,6,1083,PASS,10.8
+4,16,6,1099,PASS,129.3
+5,32,6,1131,PASS,1459.3

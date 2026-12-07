@@ -1,0 +1,5 @@
+build/
+lib/*.lib
+__pycache__/
+*.vvp
+*.vcd
